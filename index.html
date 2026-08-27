@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Sister ❤️</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <audio
+        id="backgroundMusic"
+        src="belong_together_-_mark_amborr_(mp3.pm).mp3"
+        preload="auto"
+        autoplay
+    ></audio>
+    <button
+        id="musicToggleButton"
+        class="music-stop"
+        type="button"
+        onclick="toggleBackgroundMusic()"
+        aria-label="Stop music"
+    >
+        🔇 Stop Music
+    </button>
+    <div class="stars" id="stars"></div>
+    <div class="counter">
+        <span id="pageNumber">1</span> / 6
+    </div>
+    <!-- =====================================================
+         PAGE 1
+    ===================================================== -->
+    <section class="page active" id="page1">
+        <div class="content">
+            <div class="eyebrow">
+                A little something for you
+            </div>
+            <h1>
+                For My Sister
+            </h1>
+            <h2>
+                My forever partner in crime. ❤️
+            </h2>
+            <p class="subtitle">
+                Some bonds are made by blood.
+                Some are made by memories.
+                And then there is ours —
+                a little bit of love,
+                a little bit of madness,
+                and a lifetime of memories.
+            </p>
+            <div class="rakhi-wrap">
+                <div class="rakhi-thread"></div>
+                <div class="rakhi"></div>
+            </div>
+            <button
+                class="btn"
+                onclick="nextPage()"
+            >
+                Next ✨
+            </button>
+        </div>
+    </section>
+    <!-- =====================================================
+         PAGE 2
+    ===================================================== -->
+    <section class="page" id="page2">
+        <div class="content">
+            <div class="eyebrow">
+                This is for you
+            </div>
+            <h2>
+                What's Your Name &amp; Date of Birth? 💕
+            </h2>
+            <p class="subtitle">
+                A special surprise deserves
+                to have your name on it.
+            </p>
+            <div class="name-box">
+                <select
+                    id="sisterName"
+                    aria-label="Name"
+                    required
+                >
+                    <option value="" selected disabled>Select Name</option>
+                    <option value="Bittu Jiji">Bittu Jiji</option>
+                    <option value="Yashi Jiji">Yashi Jiji</option>
+                </select>
+                <select
+                    id="dateOfBirth"
+                    autocomplete="bday"
+                    aria-label="Date of birth"
+                    required
+                >
+                    <option value="" selected disabled>Select Date of Birth</option>
+                    <option value="15/11/1997">15/11/1997</option>
+                    <option value="25/04/2000">25/04/2000</option>
+                </select>
+                <button
+                    class="btn"
+                    onclick="saveName()"
+                >
+                    Next 💗
+                </button>
+            </div>
+        </div>
+    </section>
+    <!-- =====================================================
+         PAGE 3
+    ===================================================== -->
+    <section class="page" id="page3">
+        <div class="content">
+            <div class="eyebrow">
+                Our little world
+            </div>
+            <h2>
+                Things Only Sisters Do 😂
+            </h2>
+            <p class="subtitle">
+                The fights, the secrets, the laughter...
+                and somehow, always being there for each other.
+            </p>
+            <div class="memories">
+                <div class="memory">
+                    <div class="memory-icon">
+                        😂
+                    </div>
+                    <h3>
+                        The Fights
+                    </h3>
+                    <p>
+                        We can argue about absolutely anything
+                        and somehow be laughing together
+                        five minutes later.
+                    </p>
+                </div>
+                <div class="memory">
+                    <div class="memory-icon">
+                        🤫
+                    </div>
+                    <h3>
+                        The Secrets
+                    </h3>
+                    <p>
+                        There are things only you know
+                        and things only I know.
+                        That's our little world.
+                    </p>
+                </div>
+                <div class="memory">
+                    <div class="memory-icon">
+                        ❤️
+                    </div>
+                    <h3>
+                        Always There
+                    </h3>
+                    <p>
+                        Even when everything feels difficult,
+                        knowing you're there makes
+                        everything feel better.
+                    </p>
+                </div>
+            </div>
+            <button
+                class="btn"
+                onclick="nextPage()"
+            >
+                Next 🥹
+            </button>
+        </div>
+    </section>
+    <!-- =====================================================
+         PAGE 4
+    ===================================================== -->
+    <section class="page" id="page4">
+        <div class="content">
+            <div class="eyebrow">
+                From my heart
+            </div>
+            <h2>
+                A Letter For You 💌
+            </h2>
+            <div class="letter">
+                <div class="letter-icon">
+                    🌷
+                </div>
+                <p>
+                    Dear
+                    <strong id="letterName">
+                        My Sister
+                    </strong>,
+                    <!-- <br><br> -->
+                    I don't always say it,
+                    and I probably annoy you more
+                    than I should,
+                    but I hope you know
+                    how important you are to me.
+                    <!-- <br><br> -->
+                    You've been there through
+                    the laughs, the arguments,
+                    the embarrassing moments,
+                    the silly conversations,
+                    and all those little moments
+                    that somehow became our memories.
+                    <!-- <br><br> -->
+                    One day we'll look back at all of this
+                    and realize how lucky we were
+                    to grow up together.
+                    <!-- <br><br> -->
+                    We came into this world
+                    <strong class="date-highlight"><span id="daysBetween"></span> days apart</strong>,
+                    but every moment we've shared has brought us closer.
+                    Today, I'm celebrating all those beautiful memories
+                    and the bond we continue to share.
+                    <!-- <br><br> -->
+                    So this Raksha Bandhan,
+                    I don't just want to promise
+                    to protect you.
+                    I want to promise that no matter
+                    where life takes us,
+                    you'll always have a place
+                    in my heart.
+                    <!-- <br><br> -->
+                    You're not just my sister.
+                    <strong>
+                        You're one of my favourite people
+                        in the world.
+                    </strong>
+                </p>
+                <div class="signature">
+                    Forever your vinu ❤️
+                </div>
+            </div>
+            <button
+                class="btn"
+                onclick="nextPage()"
+            >
+                One Last Thing →
+            </button>
+        </div>
+    </section>
+    <!-- =====================================================
+         PAGE 5
+    ===================================================== -->
+    <section class="page" id="page5">
+        <div class="content">
+            <div class="eyebrow">
+                Just for you
+            </div>
+            <h2>
+                There's A Gift 🎁
+            </h2>
+            <p class="subtitle">
+                I can't tell you what's inside.
+                You'll have to open it yourself. 😉
+            </p>
+            <div
+                class="gift"
+                onclick="openGift()"
+                role="button"
+                tabindex="0"
+            >
+                <div class="bow">
+                    🎀
+                </div>
+                <div class="gift-lid"></div>
+                <div class="gift-body"></div>
+                <div class="ribbon-v"></div>
+                <div class="ribbon-h"></div>
+            </div>
+            <button
+                class="btn"
+                onclick="openGift()"
+            >
+                Open Gift ✨
+            </button>
+        </div>
+    </section>
+    <!-- =====================================================
+         PAGE 6
+    ===================================================== -->
+    <section class="page" id="page6">
+        <div class="content">
+            <div class="rakhi-wrap">
+                <div class="rakhi-thread"></div>
+                <div class="rakhi"></div>
+            </div>
+            <div class="eyebrow">
+                Happy Raksha Bandhan
+            </div>
+            <h1 class="final-title">
+                <span id="finalName">
+                    Sis
+                </span> ❤️
+            </h1>
+            <p class="final-text">
+                No matter how old we get,
+                no matter how far life takes us,
+                I'll always be your brother,
+                your biggest supporter,
+                and occasionally...
+                the person who annoys you
+                the most. 😂
+                <br><br>
+                Thank you for being my sister.
+                I love you more than
+                I probably say.
+            </p>
+            <button
+                class="btn"
+                onclick="celebrate()"
+            >
+                Celebrate Our Bond 🎉
+            </button>
+        </div>
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>
